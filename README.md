@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Jeremy Li — AGI research: reasoning and abstraction" src="assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JeremyLih/JeremyLih/main/assets/banner-dark.svg">
+  <img alt="Jeremy Li — AGI research: reasoning and abstraction" src="https://raw.githubusercontent.com/JeremyLih/JeremyLih/main/assets/banner-light.svg" width="100%">
 </picture>
 
 I study how machines can learn to reason: how a system infers an abstract rule from a handful of examples and carries it to problems it has never seen. I'm drawn to the gap between pattern-matching and understanding, and to the benchmarks that make that gap measurable.
